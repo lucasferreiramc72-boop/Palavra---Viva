@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-11-23",
+  "atualizado_em": "2026-11-29",
   "mensagens": [
     {
       "id": "2026-10-11-um-passo",
@@ -393,8 +393,56 @@
     "referencia": "Mateus 11:28",
     "reflexao": "Descansar é uma maneira de reconhecer seus limites e recuperar forças. Se puder, reserve um momento para respirar, orar ou estar com quem faz bem. Uma pausa pode ajudar você a começar a próxima semana com mais serenidade.",
     "oracao": "Senhor, acalma meu coração e renova minhas forças. Ajuda-me a encontrar descanso e equilíbrio para os dias que virão. Amém."
+  },
+  {
+    "id": "2026-11-30-proposito",
+    "data": "2026-11-30",
+    "titulo": "Dê sentido ao que você faz",
+    "referencia": "Colossenses 3:17",
+    "reflexao": "As tarefas comuns também podem ser feitas com cuidado e propósito. Ao começar esta semana, escolha uma responsabilidade para realizar com atenção e uma atitude de respeito por quem será alcançado por ela.",
+    "oracao": "Deus, orienta minhas atitudes nesta semana. Ajuda-me a fazer cada coisa com honestidade, cuidado e propósito. Amém."
+  },
+  {
+    "id": "2026-12-01-fidelidade",
+    "data": "2026-12-01",
+    "titulo": "Fidelidade no caminho",
+    "referencia": "Colossenses 3:23",
+    "reflexao": "Nem todo esforço recebe reconhecimento imediato, mas fazer o que está ao seu alcance com dedicação e honestidade também tem valor. Hoje, escolha uma tarefa ou atitude importante e faça o melhor que puder, sem se comparar com os outros.",
+    "oracao": "Deus, ajuda-me a agir com dedicação, honestidade e propósito. Que eu encontre valor no caminho, mesmo quando ninguém estiver vendo. Amém."
+  },
+  {
+    "id": "2026-12-02-paciencia",
+    "data": "2026-12-02",
+    "titulo": "Respeite o tempo das coisas",
+    "referencia": "Eclesiastes 3:1",
+    "reflexao": "Nem tudo acontece no tempo que esperamos. Enquanto algumas respostas não chegam, cuide do que está ao seu alcance e respeite seu próprio ritmo. Ter paciência não é ficar parado: é seguir com atenção, sem exigir de si controle sobre tudo.",
+    "oracao": "Deus, dá-me paciência para atravessar o que ainda está em processo e sabedoria para cuidar do que posso fazer hoje. Amém."
+  },
+  {
+    "id": "2026-12-03-servico",
+    "data": "2026-12-03",
+    "titulo": "Sirva com o que você tem",
+    "referencia": "1 Pedro 4:10",
+    "reflexao": "Cada pessoa pode contribuir de um jeito. Um conselho gentil, uma ajuda prática ou alguns minutos de atenção podem fazer diferença. Ofereça o que puder com sinceridade, lembrando também de respeitar seus limites.",
+    "oracao": "Senhor, mostra-me como usar meus dons e meu tempo para fazer o bem. Ensina-me a ajudar com generosidade e equilíbrio. Amém."
+  },
+  {
+    "id": "2026-12-04-confianca",
+    "data": "2026-12-04",
+    "titulo": "Confiança para atravessar a incerteza",
+    "referencia": "Salmo 56:3",
+    "reflexao": "Quando não souber exatamente o que vem pela frente, reconheça o que sente e procure apoio. A confiança pode caminhar junto com a prudência: reúna informações, faça o que estiver ao seu alcance e avance um passo de cada vez.",
+    "oracao": "Deus, acompanha-me nos momentos de incerteza. Dá-me coragem para seguir, prudência para escolher e humildade para pedir ajuda. Amém."
+  },
+  {
+    "id": "2026-12-05-bondade",
+    "data": "2026-12-05",
+    "titulo": "Faça o bem com simplicidade",
+    "referencia": "Gálatas 6:10",
+    "reflexao": "Uma atitude de bondade não precisa ser grandiosa para ter valor. Tratar alguém com respeito, oferecer ajuda ou cumprir uma promessa são formas simples de cuidar. Escolha hoje um gesto possível e faça-o com sinceridade.",
+    "oracao": "Senhor, ajuda-me a perceber oportunidades de fazer o bem e a agir com carinho, respeito e sinceridade. Amém."
   }
-  ]
+]
 }
 
 
