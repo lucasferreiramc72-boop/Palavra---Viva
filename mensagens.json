@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "atualizado_em": "2026-12-07",
+  "atualizado_em": "2026-12-14",
   "mensagens": [
     {
       "id": "2026-10-11-um-passo",
@@ -498,22 +498,69 @@
     "reflexao": "Uma palavra amiga, uma ajuda ou um momento tranquilo podem trazer alívio ao longo da semana. Reconhecer esses cuidados não apaga as dificuldades, mas pode renovar o ânimo para continuar.",
     "oracao": "Senhor, obrigado pelo cuidado que recebo. Ajuda-me a valorizar os pequenos gestos e a compartilhar bondade. Amém."
   },
-  {
+      {
     "id": "2026-12-13-renovacao",
     "data": "2026-12-13",
     "titulo": "Renove suas forças",
     "referencia": "Mateus 11:28",
     "reflexao": "O descanso também faz parte da caminhada. Se puder, separe um tempo para desacelerar e refletir sobre a semana. Cuidar de você pode ajudar a retomar suas responsabilidades com mais clareza.",
     "oracao": "Deus, acolhe meu cansaço e renova minhas forças. Dá-me tranquilidade para descansar e esperança para a nova semana. Amém."
+  },
+  {
+    "id": "2026-12-14-novo-caminho",
+    "data": "2026-12-14",
+    "titulo": "Um novo caminho começa hoje",
+    "referencia": "Salmo 143:8",
+    "reflexao": "Uma nova semana pode trazer planos e também incertezas. Antes de tentar resolver tudo, faça uma pausa e escolha o próximo passo que está ao seu alcance. Confie a Deus seus caminhos e siga com atenção e responsabilidade.",
+    "oracao": "Senhor, orienta meus passos nesta semana. Dá-me serenidade para começar e sabedoria para cuidar do que está diante de mim. Amém."
+  },
+  {
+    "id": "2026-12-15-palavras",
+    "data": "2026-12-15",
+    "titulo": "Palavras que fazem bem",
+    "referencia": "Provérbios 16:24",
+    "reflexao": "Uma palavra gentil pode trazer conforto e aproximar as pessoas. Hoje, procure falar com sinceridade e respeito, especialmente em uma conversa difícil. Gentileza também pode caminhar junto com limites saudáveis.",
+    "oracao": "Deus, ajuda-me a escolher palavras sinceras e cuidadosas. Que eu saiba ouvir e conversar com respeito. Amém."
+  },
+  {
+    "id": "2026-12-16-esperanca",
+    "data": "2026-12-16",
+    "titulo": "Esperança no tempo de espera",
+    "referencia": "Romanos 12:12",
+    "reflexao": "Esperar uma resposta ou uma mudança pode ser cansativo. Enquanto isso, procure cuidar do que depende de você e divida suas preocupações com alguém de confiança. A esperança pode ser alimentada por pequenos passos e pelo apoio que recebemos.",
+    "oracao": "Senhor, fortalece minha esperança enquanto espero. Dá-me paciência para atravessar este tempo e coragem para pedir ajuda. Amém."
+  },
+  {
+    "id": "2026-12-17-bondade",
+    "data": "2026-12-17",
+    "titulo": "Um gesto de bondade",
+    "referencia": "Efésios 4:32",
+    "reflexao": "A bondade pode aparecer em atitudes simples: ouvir alguém, oferecer ajuda ou tratar uma pessoa com paciência. Escolha um gesto possível para hoje, sem esquecer de cuidar dos seus próprios limites.",
+    "oracao": "Deus, ensina-me a agir com compaixão e respeito. Ajuda-me a perceber como posso fazer o bem hoje. Amém."
+  },
+  {
+    "id": "2026-12-18-confianca",
+    "data": "2026-12-18",
+    "titulo": "Coragem diante das incertezas",
+    "referencia": "Salmo 56:3",
+    "reflexao": "Quando o futuro parecer incerto, reconheça o que sente e procure apoio. Confiar não significa deixar de se preparar: reúna informações, cuide do que é possível e siga um passo de cada vez.",
+    "oracao": "Senhor, acompanha-me nas incertezas. Dá-me coragem, prudência e pessoas de confiança para caminhar comigo. Amém."
+  },
+  {
+    "id": "2026-12-19-gratidao",
+    "data": "2026-12-19",
+    "titulo": "Lembre-se do cuidado recebido",
+    "referencia": "Salmo 103:2",
+    "reflexao": "Ao olhar para a semana, lembre-se de um gesto de apoio ou de um momento que trouxe alívio. A gratidão não precisa esconder as dificuldades; ela também pode nos ajudar a reconhecer quem esteve ao nosso lado.",
+    "oracao": "Deus, obrigado pelos cuidados que recebi. Ajuda-me a valorizar as pessoas e a compartilhar a bondade que encontro pelo caminho. Amém."
+  },
+  {
+    "id": "2026-12-20-descanso",
+    "data": "2026-12-20",
+    "titulo": "Uma pausa para renovar",
+    "referencia": "Marcos 6:31",
+    "reflexao": "Em meio aos compromissos, descansar também é importante. Se puder, reserve um momento para respirar, orar ou estar com quem você ama. Uma pausa pode ajudar você a retomar o caminho com mais tranquilidade.",
+    "oracao": "Senhor, acolhe meu cansaço e renova minhas forças. Ajuda-me a descansar e a começar a nova semana com serenidade. Amém."
   }
   ]
 }
-
-
-
-
-
-
-
-
-
